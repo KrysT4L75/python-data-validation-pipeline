@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "recpipe"
-version = "0.1.0"
+version = "0.1.1"
 description = "Audit, reduce, transform and validate large record-based text datasets — safely, with verification at every step."
 readme = "README.md"
 license = { file = "LICENSE" }

@@ -6,11 +6,15 @@ follow [Semantic Versioning](https://semver.org/) once it reaches 1.0.
 
 ## [Unreleased]
 
+## [0.1.1] — 2026-12-26
+
+Documentation and sample-data release. The package behaves exactly as in 0.1.0.
+
 ### Changed
 
 - Sample dataset, demo rules and documentation examples now use a synthetic order export
   (same shape as before: 13 files, 240 records, a planted duplicate folder and an empty
-  file). The quickstart marker is now `"ORDER #"`. No change to the package's behavior.
+  file). The quickstart marker, also shown in the `--marker` help text, is now `"ORDER #"`.
 - README leads with the measured results of the original project, and describes more
   precisely what `validate` shares with the other stages.
 
@@ -18,6 +22,8 @@ follow [Semantic Versioning](https://semver.org/) once it reaches 1.0.
 
 - The sample data keeps its CRLF line endings in git (`.gitattributes`), so the byte
   counts in the README are the same on every operating system.
+- CI runs the Linux Python 3.9 tests on `ubuntu-24.04`, because the newer `ubuntu-latest`
+  image has no Python 3.9 build. Python 3.9 stays supported and tested.
 
 ## [0.1.0] — 2026-07-08
 
@@ -50,5 +56,6 @@ engagement) into an installable package with a full CLI.
 - Documentation: rewritten README, `docs/ROADMAP.md`, `CONTRIBUTING.md`, issue
   templates; the original case study remains in `docs/CASE_STUDY_EN.md`.
 
-[Unreleased]: https://github.com/arpadd23/python-data-validation-pipeline/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/arpadd23/python-data-validation-pipeline/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/arpadd23/python-data-validation-pipeline/releases/tag/v0.1.1
 [0.1.0]: https://github.com/arpadd23/python-data-validation-pipeline/releases/tag/v0.1.0
