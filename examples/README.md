@@ -8,8 +8,8 @@ client data appears anywhere in this repository.
 
 | Path | What it is |
 |---|---|
-| `sample_data/` | 13 files / 240 records in the public PokerStars hand-history text format, used by the README quickstart and the CI smoke job. |
-| `rules/anonymize.json` | Demo transform rules: anonymize the six fictional player names. |
+| `sample_data/` | 13 files / 240 records imitating the text export of an order-management system, used by the README quickstart and the CI smoke job. |
+| `rules/anonymize.json` | Demo transform rules: anonymize the six fictional customer and staff names. |
 | `generate_sample_data.py` | Regenerates `sample_data/` from scratch (`python examples/generate_sample_data.py`). |
 
 ## Planted data-quality problems
@@ -24,14 +24,14 @@ mirroring what actually happened in the original project:
 Run the quickstart from the repository root:
 
 ```bash
-recpipe audit --input examples/sample_data --marker "PokerStars Hand #"
+recpipe audit --input examples/sample_data --marker "ORDER #"
 ```
 
 and both problems are reported. See the [README](../README.md#quickstart) for the full
 audit → reduce → transform → validate walkthrough.
 
-## Why poker hands?
+## Using your own format
 
-The original project (see [the case study](../docs/CASE_STUDY_EN.md)) processed poker
-simulator output, so the sample data uses the same public text format. recpipe itself
-is format-agnostic: point `--marker` at whatever your records start with.
+The order format is only an example; it is not the format of the
+[original project](../docs/CASE_STUDY_EN.md). recpipe itself is format-agnostic: point
+`--marker` at whatever your records start with.

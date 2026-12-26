@@ -1,716 +1,499 @@
-PokerStars Hand #9000000138: Hold'em No Limit ($0.50/$1.00) - 2024/01/14 05:52:12 ET
-Table 'Demo-TableTypeB-5' 6-max Seat #4 is the button
-Seat 1: Alice ($73.00 in chips)
-Seat 2: Bob ($183.00 in chips)
-Seat 3: Carol ($155.00 in chips)
-Seat 4: Dave ($86.00 in chips)
-Seat 5: Erin ($192.00 in chips)
-Seat 6: Frank ($91.00 in chips)
-Erin: posts small blind $0.50
-Frank: posts big blind $1.00
-*** HOLE CARDS ***
-Alice: folds
-Bob: folds
-Carol: folds
-Dave: folds
-Frank: calls $1.50
-*** FLOP *** [Ts 9s 4c]
-Frank: checks
-Erin: bets $4.00
-Frank: folds
-Uncalled bet ($4.00) returned to Erin
-Erin collected $5.50 from pot
-*** SUMMARY ***
-Total pot $5.50
-Board [Ts 9s 4c]
+ORDER #9000000138 | placed 2024-01-16 12:37:23 UTC | currency EUR
+Source: demo-TableTypeB-5
+Customer: Erin
+Line 1: SKU-1750 | qty 12 | unit 19.99 | total 239.88
+Line 2: SKU-1343 | qty 2 | unit 4.50 | total 9.00
+Net total: 248.88
+Shipping: 5.90
+--- EVENTS ---
+2024-01-16 12:37:23 PLACED by Erin
+2024-01-16 17:20:56 CONFIRMED by Frank
+2024-01-16 18:31:12 PICKED by Carol
+2024-01-17 04:26:52 PACKED by Alice
+2024-01-17 05:50:23 SHIPPED by Bob
+2024-01-18 22:50:23 DELIVERED | Erin
+--- SUMMARY ---
+Order total: 254.78
+Status: delivered
 
-PokerStars Hand #9000000139: Hold'em No Limit ($0.50/$1.00) - 2024/01/10 02:48:10 ET
-Table 'Demo-TableTypeB-5' 6-max Seat #4 is the button
-Seat 1: Alice ($97.00 in chips)
-Seat 2: Bob ($171.00 in chips)
-Seat 3: Carol ($83.00 in chips)
-Seat 4: Dave ($116.00 in chips)
-Seat 5: Erin ($175.00 in chips)
-Seat 6: Frank ($149.00 in chips)
-Erin: posts small blind $0.50
-Frank: posts big blind $1.00
-*** HOLE CARDS ***
-Alice: folds
-Bob: folds
-Carol: folds
-Dave: raises $2.00 to $3.00
-Erin: folds
-Frank: calls $2.00
-*** FLOP *** [8h 8d 3c]
-Frank: checks
-Dave: bets $4.00
-Frank: folds
-Uncalled bet ($4.00) returned to Dave
-Dave collected $6.50 from pot
-*** SUMMARY ***
-Total pot $6.50
-Board [8h 8d 3c]
+ORDER #9000000139 | placed 2024-01-02 18:11:24 UTC | currency EUR
+Source: demo-TableTypeB-5
+Customer: Erin
+Line 1: SKU-1233 | qty 10 | unit 4.50 | total 45.00
+Net total: 45.00
+Shipping: 9.90
+--- EVENTS ---
+2024-01-02 18:11:24 PLACED by Erin
+2024-01-03 02:57:24 CONFIRMED by Bob
+2024-01-03 03:48:18 PICKED by Carol
+2024-01-03 04:05:33 PACKED by Alice
+2024-01-03 04:58:03 SHIPPED by Frank
+2024-01-04 15:58:03 RETURNED | Erin
+--- SUMMARY ---
+Order total: 54.90
+Status: returned
 
-PokerStars Hand #9000000140: Hold'em No Limit ($0.50/$1.00) - 2024/01/01 13:03:25 ET
-Table 'Demo-TableTypeB-5' 6-max Seat #4 is the button
-Seat 1: Alice ($158.00 in chips)
-Seat 2: Bob ($80.00 in chips)
-Seat 3: Carol ($155.00 in chips)
-Seat 4: Dave ($117.00 in chips)
-Seat 5: Erin ($67.00 in chips)
-Seat 6: Frank ($141.00 in chips)
-Erin: posts small blind $0.50
-Frank: posts big blind $1.00
-*** HOLE CARDS ***
-Alice: folds
-Bob: folds
-Carol: folds
-Dave: folds
-Frank: calls $2.00
-*** FLOP *** [Ah Kd 5h]
-Frank: checks
-Erin: bets $4.00
-Frank: folds
-Uncalled bet ($4.00) returned to Erin
-Erin collected $6.50 from pot
-*** SUMMARY ***
-Total pot $6.50
-Board [Ah Kd 5h]
+ORDER #9000000140 | placed 2024-01-05 06:30:56 UTC | currency EUR
+Source: demo-TableTypeB-5
+Customer: Alice
+Line 1: SKU-1277 | qty 7 | unit 19.99 | total 139.93
+Line 2: SKU-1381 | qty 2 | unit 79.00 | total 158.00
+Net total: 297.93
+Shipping: 0.00
+--- EVENTS ---
+2024-01-05 06:30:56 PLACED by Alice
+2024-01-05 15:10:39 CONFIRMED by Erin
+2024-01-05 16:08:50 PICKED by Dave
+2024-01-05 20:02:41 PACKED by Frank
+2024-01-06 04:55:43 SHIPPED by Bob
+2024-01-07 17:55:43 DELIVERED | Alice
+--- SUMMARY ---
+Order total: 297.93
+Status: delivered
 
-PokerStars Hand #9000000141: Hold'em No Limit ($0.50/$1.00) - 2024/01/04 22:41:21 ET
-Table 'Demo-TableTypeB-5' 6-max Seat #4 is the button
-Seat 1: Alice ($133.00 in chips)
-Seat 2: Bob ($180.00 in chips)
-Seat 3: Carol ($95.00 in chips)
-Seat 4: Dave ($180.00 in chips)
-Seat 5: Erin ($174.00 in chips)
-Seat 6: Frank ($61.00 in chips)
-Erin: posts small blind $0.50
-Frank: posts big blind $1.00
-*** HOLE CARDS ***
-Alice: folds
-Bob: folds
-Carol: raises $1.50 to $2.50
-Dave: folds
-Erin: folds
-Frank: calls $1.50
-*** FLOP *** [7c 3d 2s]
-Frank: checks
-Carol: bets $4.00
-Frank: folds
-Uncalled bet ($4.00) returned to Carol
-Carol collected $5.50 from pot
-*** SUMMARY ***
-Total pot $5.50
-Board [7c 3d 2s]
+ORDER #9000000141 | placed 2024-01-15 10:16:42 UTC | currency EUR
+Source: demo-TableTypeB-5
+Customer: Carol
+Line 1: SKU-1298 | qty 6 | unit 12.50 | total 75.00
+Net total: 75.00
+Shipping: 9.90
+--- EVENTS ---
+2024-01-15 10:16:42 PLACED by Carol
+2024-01-15 15:33:29 CONFIRMED by Frank
+2024-01-15 19:46:58 PICKED by Alice
+2024-01-16 02:09:35 PACKED by Erin
+2024-01-16 10:40:24 SHIPPED by Bob
+2024-01-18 23:40:24 DELIVERED | Carol
+--- SUMMARY ---
+Order total: 84.90
+Status: delivered
 
-PokerStars Hand #9000000142: Hold'em No Limit ($0.50/$1.00) - 2024/01/03 00:16:13 ET
-Table 'Demo-TableTypeB-5' 6-max Seat #4 is the button
-Seat 1: Alice ($195.00 in chips)
-Seat 2: Bob ($168.00 in chips)
-Seat 3: Carol ($88.00 in chips)
-Seat 4: Dave ($133.00 in chips)
-Seat 5: Erin ($120.00 in chips)
-Seat 6: Frank ($137.00 in chips)
-Erin: posts small blind $0.50
-Frank: posts big blind $1.00
-*** HOLE CARDS ***
-Alice: folds
-Bob: folds
-Carol: raises $2.50 to $3.50
-Dave: folds
-Erin: folds
-Frank: calls $2.50
-*** FLOP *** [8h 8d 3c]
-Frank: checks
-Carol: bets $4.00
-Frank: folds
-Uncalled bet ($4.00) returned to Carol
-Carol collected $7.50 from pot
-*** SUMMARY ***
-Total pot $7.50
-Board [8h 8d 3c]
+ORDER #9000000142 | placed 2024-01-24 19:53:58 UTC | currency EUR
+Source: demo-TableTypeB-5
+Customer: Bob
+Line 1: SKU-1651 | qty 9 | unit 19.99 | total 179.91
+Line 2: SKU-1973 | qty 12 | unit 4.50 | total 54.00
+Net total: 233.91
+Shipping: 5.90
+--- EVENTS ---
+2024-01-24 19:53:58 PLACED by Bob
+2024-01-24 20:00:46 CONFIRMED by Frank
+2024-01-25 02:31:40 PICKED by Alice
+2024-01-25 07:50:46 PACKED by Erin
+2024-01-25 11:26:19 SHIPPED by Dave
+2024-01-26 14:26:19 RETURNED | Bob
+--- SUMMARY ---
+Order total: 239.81
+Status: returned
 
-PokerStars Hand #9000000143: Hold'em No Limit ($0.50/$1.00) - 2024/01/04 01:15:26 ET
-Table 'Demo-TableTypeB-5' 6-max Seat #4 is the button
-Seat 1: Alice ($76.00 in chips)
-Seat 2: Bob ($88.00 in chips)
-Seat 3: Carol ($187.00 in chips)
-Seat 4: Dave ($197.00 in chips)
-Seat 5: Erin ($64.00 in chips)
-Seat 6: Frank ($191.00 in chips)
-Erin: posts small blind $0.50
-Frank: posts big blind $1.00
-*** HOLE CARDS ***
-Alice: folds
-Bob: folds
-Carol: folds
-Dave: folds
-Frank: calls $2.50
-*** FLOP *** [Qd Jc 6h]
-Frank: checks
-Erin: bets $4.00
-Frank: folds
-Uncalled bet ($4.00) returned to Erin
-Erin collected $7.50 from pot
-*** SUMMARY ***
-Total pot $7.50
-Board [Qd Jc 6h]
+ORDER #9000000143 | placed 2024-01-16 02:10:50 UTC | currency EUR
+Source: demo-TableTypeB-5
+Customer: Bob
+Line 1: SKU-1469 | qty 12 | unit 19.99 | total 239.88
+Line 2: SKU-1594 | qty 12 | unit 4.50 | total 54.00
+Line 3: SKU-1136 | qty 2 | unit 79.00 | total 158.00
+Line 4: SKU-1076 | qty 11 | unit 34.00 | total 374.00
+Net total: 825.88
+Shipping: 9.90
+--- EVENTS ---
+2024-01-16 02:10:50 PLACED by Bob
+2024-01-16 11:56:53 CONFIRMED by Carol
+2024-01-16 19:27:35 PICKED by Alice
+2024-01-16 21:45:50 PACKED by Dave
+2024-01-17 02:49:06 SHIPPED by Erin
+2024-01-19 20:49:06 DELIVERED | Bob
+--- SUMMARY ---
+Order total: 835.78
+Status: delivered
 
-PokerStars Hand #9000000144: Hold'em No Limit ($0.50/$1.00) - 2024/01/19 07:45:09 ET
-Table 'Demo-TableTypeB-5' 6-max Seat #4 is the button
-Seat 1: Alice ($150.00 in chips)
-Seat 2: Bob ($121.00 in chips)
-Seat 3: Carol ($166.00 in chips)
-Seat 4: Dave ($107.00 in chips)
-Seat 5: Erin ($81.00 in chips)
-Seat 6: Frank ($194.00 in chips)
-Erin: posts small blind $0.50
-Frank: posts big blind $1.00
-*** HOLE CARDS ***
-Alice: folds
-Bob: folds
-Carol: folds
-Dave: raises $2.00 to $3.00
-Erin: folds
-Frank: calls $2.00
-*** FLOP *** [7c 3d 2s]
-Frank: checks
-Dave: bets $4.00
-Frank: folds
-Uncalled bet ($4.00) returned to Dave
-Dave collected $6.50 from pot
-*** SUMMARY ***
-Total pot $6.50
-Board [7c 3d 2s]
+ORDER #9000000144 | placed 2024-01-26 14:18:25 UTC | currency EUR
+Source: demo-TableTypeB-5
+Customer: Frank
+Line 1: SKU-1139 | qty 2 | unit 12.50 | total 25.00
+Line 2: SKU-1159 | qty 10 | unit 4.50 | total 45.00
+Net total: 70.00
+Shipping: 0.00
+--- EVENTS ---
+2024-01-26 14:18:25 PLACED by Frank
+2024-01-26 17:11:53 CONFIRMED by Carol
+2024-01-27 01:14:13 PICKED by Erin
+2024-01-27 08:15:20 PACKED by Bob
+2024-01-27 17:28:42 SHIPPED by Dave
+2024-01-30 06:28:42 DELIVERED | Frank
+--- SUMMARY ---
+Order total: 70.00
+Status: delivered
 
-PokerStars Hand #9000000145: Hold'em No Limit ($0.50/$1.00) - 2024/01/12 02:33:34 ET
-Table 'Demo-TableTypeB-5' 6-max Seat #4 is the button
-Seat 1: Alice ($65.00 in chips)
-Seat 2: Bob ($159.00 in chips)
-Seat 3: Carol ($180.00 in chips)
-Seat 4: Dave ($71.00 in chips)
-Seat 5: Erin ($159.00 in chips)
-Seat 6: Frank ($155.00 in chips)
-Erin: posts small blind $0.50
-Frank: posts big blind $1.00
-*** HOLE CARDS ***
-Alice: folds
-Bob: folds
-Carol: folds
-Dave: folds
-Frank: calls $2.50
-*** FLOP *** [8h 8d 3c]
-Frank: checks
-Erin: bets $4.00
-Frank: folds
-Uncalled bet ($4.00) returned to Erin
-Erin collected $7.50 from pot
-*** SUMMARY ***
-Total pot $7.50
-Board [8h 8d 3c]
+ORDER #9000000145 | placed 2024-01-15 11:13:30 UTC | currency EUR
+Source: demo-TableTypeB-5
+Customer: Dave
+Line 1: SKU-1041 | qty 12 | unit 79.00 | total 948.00
+Line 2: SKU-1151 | qty 4 | unit 19.99 | total 79.96
+Line 3: SKU-1991 | qty 2 | unit 12.50 | total 25.00
+Net total: 1052.96
+Shipping: 5.90
+--- EVENTS ---
+2024-01-15 11:13:30 PLACED by Dave
+2024-01-15 18:04:02 CONFIRMED by Carol
+2024-01-15 18:59:45 PICKED by Alice
+2024-01-16 00:11:01 PACKED by Frank
+2024-01-16 03:14:02 SHIPPED by Erin
+2024-01-19 03:14:02 RETURNED | Dave
+--- SUMMARY ---
+Order total: 1058.86
+Status: returned
 
-PokerStars Hand #9000000146: Hold'em No Limit ($0.50/$1.00) - 2024/01/09 23:01:22 ET
-Table 'Demo-TableTypeB-5' 6-max Seat #4 is the button
-Seat 1: Alice ($86.00 in chips)
-Seat 2: Bob ($145.00 in chips)
-Seat 3: Carol ($94.00 in chips)
-Seat 4: Dave ($71.00 in chips)
-Seat 5: Erin ($150.00 in chips)
-Seat 6: Frank ($199.00 in chips)
-Erin: posts small blind $0.50
-Frank: posts big blind $1.00
-*** HOLE CARDS ***
-Alice: folds
-Bob: folds
-Carol: raises $2.00 to $3.00
-Dave: folds
-Erin: folds
-Frank: calls $2.00
-*** FLOP *** [Ah Kd 5h]
-Frank: checks
-Carol: bets $4.00
-Frank: folds
-Uncalled bet ($4.00) returned to Carol
-Carol collected $6.50 from pot
-*** SUMMARY ***
-Total pot $6.50
-Board [Ah Kd 5h]
+ORDER #9000000146 | placed 2024-01-28 16:27:50 UTC | currency EUR
+Source: demo-TableTypeB-5
+Customer: Erin
+Line 1: SKU-1012 | qty 3 | unit 4.50 | total 13.50
+Net total: 13.50
+Shipping: 0.00
+--- EVENTS ---
+2024-01-28 16:27:50 PLACED by Erin
+2024-01-28 20:19:58 CONFIRMED by Frank
+2024-01-28 23:47:50 PICKED by Bob
+2024-01-29 06:43:13 PACKED by Alice
+2024-01-29 08:14:50 SHIPPED by Dave
+2024-01-31 09:14:50 DELIVERED | Erin
+--- SUMMARY ---
+Order total: 13.50
+Status: delivered
 
-PokerStars Hand #9000000147: Hold'em No Limit ($0.50/$1.00) - 2024/01/11 20:11:53 ET
-Table 'Demo-TableTypeB-5' 6-max Seat #4 is the button
-Seat 1: Alice ($106.00 in chips)
-Seat 2: Bob ($94.00 in chips)
-Seat 3: Carol ($76.00 in chips)
-Seat 4: Dave ($177.00 in chips)
-Seat 5: Erin ($69.00 in chips)
-Seat 6: Frank ($135.00 in chips)
-Erin: posts small blind $0.50
-Frank: posts big blind $1.00
-*** HOLE CARDS ***
-Alice: folds
-Bob: folds
-Carol: folds
-Dave: folds
-Frank: calls $2.00
-*** FLOP *** [Qd Jc 6h]
-Frank: checks
-Erin: bets $4.00
-Frank: folds
-Uncalled bet ($4.00) returned to Erin
-Erin collected $6.50 from pot
-*** SUMMARY ***
-Total pot $6.50
-Board [Qd Jc 6h]
+ORDER #9000000147 | placed 2024-01-27 02:43:48 UTC | currency EUR
+Source: demo-TableTypeB-5
+Customer: Alice
+Line 1: SKU-1125 | qty 2 | unit 19.99 | total 39.98
+Line 2: SKU-1051 | qty 1 | unit 34.00 | total 34.00
+Net total: 73.98
+Shipping: 0.00
+--- EVENTS ---
+2024-01-27 02:43:48 PLACED by Alice
+2024-01-27 12:36:15 CONFIRMED by Frank
+2024-01-27 19:25:46 PICKED by Bob
+2024-01-27 20:01:10 PACKED by Carol
+2024-01-28 03:22:21 SHIPPED by Dave
+2024-01-29 13:22:21 DELIVERED | Alice
+--- SUMMARY ---
+Order total: 73.98
+Status: delivered
 
-PokerStars Hand #9000000148: Hold'em No Limit ($0.50/$1.00) - 2024/01/07 01:50:12 ET
-Table 'Demo-TableTypeB-5' 6-max Seat #4 is the button
-Seat 1: Alice ($191.00 in chips)
-Seat 2: Bob ($161.00 in chips)
-Seat 3: Carol ($199.00 in chips)
-Seat 4: Dave ($181.00 in chips)
-Seat 5: Erin ($124.00 in chips)
-Seat 6: Frank ($69.00 in chips)
-Erin: posts small blind $0.50
-Frank: posts big blind $1.00
-*** HOLE CARDS ***
-Alice: folds
-Bob: folds
-Carol: raises $2.00 to $3.00
-Dave: folds
-Erin: folds
-Frank: calls $2.00
-*** FLOP *** [Ts 9s 4c]
-Frank: checks
-Carol: bets $4.00
-Frank: folds
-Uncalled bet ($4.00) returned to Carol
-Carol collected $6.50 from pot
-*** SUMMARY ***
-Total pot $6.50
-Board [Ts 9s 4c]
+ORDER #9000000148 | placed 2024-01-06 10:00:42 UTC | currency EUR
+Source: demo-TableTypeB-5
+Customer: Carol
+Line 1: SKU-1903 | qty 8 | unit 34.00 | total 272.00
+Line 2: SKU-1062 | qty 9 | unit 34.00 | total 306.00
+Line 3: SKU-1392 | qty 2 | unit 19.99 | total 39.98
+Net total: 617.98
+Shipping: 0.00
+--- EVENTS ---
+2024-01-06 10:00:42 PLACED by Carol
+2024-01-06 17:14:54 CONFIRMED by Dave
+2024-01-07 02:18:09 PICKED by Bob
+2024-01-07 11:39:59 PACKED by Alice
+2024-01-07 12:04:23 SHIPPED by Frank
+2024-01-10 02:04:23 DELIVERED | Carol
+--- SUMMARY ---
+Order total: 617.98
+Status: delivered
 
-PokerStars Hand #9000000149: Hold'em No Limit ($0.50/$1.00) - 2024/01/25 20:12:18 ET
-Table 'Demo-TableTypeB-5' 6-max Seat #4 is the button
-Seat 1: Alice ($129.00 in chips)
-Seat 2: Bob ($91.00 in chips)
-Seat 3: Carol ($154.00 in chips)
-Seat 4: Dave ($171.00 in chips)
-Seat 5: Erin ($162.00 in chips)
-Seat 6: Frank ($172.00 in chips)
-Erin: posts small blind $0.50
-Frank: posts big blind $1.00
-*** HOLE CARDS ***
-Alice: folds
-Bob: folds
-Carol: folds
-Dave: raises $1.50 to $2.50
-Erin: folds
-Frank: calls $1.50
-*** FLOP *** [Ts 9s 4c]
-Frank: checks
-Dave: bets $4.00
-Frank: folds
-Uncalled bet ($4.00) returned to Dave
-Dave collected $5.50 from pot
-*** SUMMARY ***
-Total pot $5.50
-Board [Ts 9s 4c]
+ORDER #9000000149 | placed 2024-01-16 19:49:31 UTC | currency EUR
+Source: demo-TableTypeB-5
+Customer: Dave
+Line 1: SKU-1611 | qty 1 | unit 19.99 | total 19.99
+Line 2: SKU-1917 | qty 4 | unit 4.50 | total 18.00
+Net total: 37.99
+Shipping: 5.90
+--- EVENTS ---
+2024-01-16 19:49:31 PLACED by Dave
+2024-01-16 20:54:22 CONFIRMED by Carol
+2024-01-17 05:02:55 PICKED by Erin
+2024-01-17 11:14:44 PACKED by Bob
+2024-01-17 15:17:54 SHIPPED by Frank
+2024-01-18 09:17:54 DELIVERED | Dave
+--- SUMMARY ---
+Order total: 43.89
+Status: delivered
 
-PokerStars Hand #9000000150: Hold'em No Limit ($0.50/$1.00) - 2024/01/13 10:11:31 ET
-Table 'Demo-TableTypeB-5' 6-max Seat #4 is the button
-Seat 1: Alice ($192.00 in chips)
-Seat 2: Bob ($128.00 in chips)
-Seat 3: Carol ($81.00 in chips)
-Seat 4: Dave ($168.00 in chips)
-Seat 5: Erin ($80.00 in chips)
-Seat 6: Frank ($170.00 in chips)
-Erin: posts small blind $0.50
-Frank: posts big blind $1.00
-*** HOLE CARDS ***
-Alice: folds
-Bob: folds
-Carol: folds
-Dave: folds
-Frank: calls $2.00
-*** FLOP *** [Ts 9s 4c]
-Frank: checks
-Erin: bets $4.00
-Frank: folds
-Uncalled bet ($4.00) returned to Erin
-Erin collected $6.50 from pot
-*** SUMMARY ***
-Total pot $6.50
-Board [Ts 9s 4c]
+ORDER #9000000150 | placed 2024-01-22 08:46:48 UTC | currency EUR
+Source: demo-TableTypeB-5
+Customer: Carol
+Line 1: SKU-1242 | qty 3 | unit 12.50 | total 37.50
+Line 2: SKU-1825 | qty 10 | unit 19.99 | total 199.90
+Line 3: SKU-1935 | qty 12 | unit 19.99 | total 239.88
+Net total: 477.28
+Shipping: 9.90
+--- EVENTS ---
+2024-01-22 08:46:48 PLACED by Carol
+2024-01-22 09:20:33 CONFIRMED by Erin
+2024-01-22 15:26:09 PICKED by Alice
+2024-01-23 01:08:18 PACKED by Dave
+2024-01-23 10:49:30 SHIPPED by Bob
+2024-01-26 03:49:30 RETURNED | Carol
+--- SUMMARY ---
+Order total: 487.18
+Status: returned
 
-PokerStars Hand #9000000151: Hold'em No Limit ($0.50/$1.00) - 2024/01/20 05:34:18 ET
-Table 'Demo-TableTypeB-5' 6-max Seat #4 is the button
-Seat 1: Alice ($143.00 in chips)
-Seat 2: Bob ($135.00 in chips)
-Seat 3: Carol ($138.00 in chips)
-Seat 4: Dave ($174.00 in chips)
-Seat 5: Erin ($169.00 in chips)
-Seat 6: Frank ($102.00 in chips)
-Erin: posts small blind $0.50
-Frank: posts big blind $1.00
-*** HOLE CARDS ***
-Alice: folds
-Bob: folds
-Carol: folds
-Dave: raises $1.50 to $2.50
-Erin: folds
-Frank: calls $1.50
-*** FLOP *** [7c 3d 2s]
-Frank: checks
-Dave: bets $4.00
-Frank: folds
-Uncalled bet ($4.00) returned to Dave
-Dave collected $5.50 from pot
-*** SUMMARY ***
-Total pot $5.50
-Board [7c 3d 2s]
+ORDER #9000000151 | placed 2024-01-18 11:15:08 UTC | currency EUR
+Source: demo-TableTypeB-5
+Customer: Bob
+Line 1: SKU-1020 | qty 10 | unit 12.50 | total 125.00
+Line 2: SKU-1000 | qty 9 | unit 34.00 | total 306.00
+Net total: 431.00
+Shipping: 5.90
+--- EVENTS ---
+2024-01-18 11:15:08 PLACED by Bob
+2024-01-18 14:46:59 CONFIRMED by Dave
+2024-01-18 17:05:20 PICKED by Alice
+2024-01-18 20:12:18 PACKED by Erin
+2024-01-19 01:48:21 SHIPPED by Carol
+2024-01-19 14:48:21 DELIVERED | Bob
+--- SUMMARY ---
+Order total: 436.90
+Status: delivered
 
-PokerStars Hand #9000000152: Hold'em No Limit ($0.50/$1.00) - 2024/01/23 14:22:28 ET
-Table 'Demo-TableTypeB-5' 6-max Seat #4 is the button
-Seat 1: Alice ($171.00 in chips)
-Seat 2: Bob ($130.00 in chips)
-Seat 3: Carol ($74.00 in chips)
-Seat 4: Dave ($79.00 in chips)
-Seat 5: Erin ($163.00 in chips)
-Seat 6: Frank ($153.00 in chips)
-Erin: posts small blind $0.50
-Frank: posts big blind $1.00
-*** HOLE CARDS ***
-Alice: folds
-Bob: folds
-Carol: raises $2.50 to $3.50
-Dave: folds
-Erin: folds
-Frank: calls $2.50
-*** FLOP *** [Ts 9s 4c]
-Frank: checks
-Carol: bets $4.00
-Frank: folds
-Uncalled bet ($4.00) returned to Carol
-Carol collected $7.50 from pot
-*** SUMMARY ***
-Total pot $7.50
-Board [Ts 9s 4c]
+ORDER #9000000152 | placed 2024-01-19 05:09:26 UTC | currency EUR
+Source: demo-TableTypeB-5
+Customer: Alice
+Line 1: SKU-1344 | qty 10 | unit 4.50 | total 45.00
+Line 2: SKU-1139 | qty 5 | unit 19.99 | total 99.95
+Line 3: SKU-1810 | qty 3 | unit 34.00 | total 102.00
+Line 4: SKU-1664 | qty 11 | unit 34.00 | total 374.00
+Net total: 620.95
+Shipping: 5.90
+--- EVENTS ---
+2024-01-19 05:09:26 PLACED by Alice
+2024-01-19 08:13:11 CONFIRMED by Erin
+2024-01-19 17:53:55 PICKED by Carol
+2024-01-20 00:04:09 PACKED by Frank
+2024-01-20 03:08:33 SHIPPED by Bob
+2024-01-21 10:08:33 DELIVERED | Alice
+--- SUMMARY ---
+Order total: 626.85
+Status: delivered
 
-PokerStars Hand #9000000153: Hold'em No Limit ($0.50/$1.00) - 2024/01/17 23:43:10 ET
-Table 'Demo-TableTypeB-5' 6-max Seat #4 is the button
-Seat 1: Alice ($172.00 in chips)
-Seat 2: Bob ($68.00 in chips)
-Seat 3: Carol ($92.00 in chips)
-Seat 4: Dave ($77.00 in chips)
-Seat 5: Erin ($120.00 in chips)
-Seat 6: Frank ($153.00 in chips)
-Erin: posts small blind $0.50
-Frank: posts big blind $1.00
-*** HOLE CARDS ***
-Alice: folds
-Bob: folds
-Carol: raises $1.50 to $2.50
-Dave: folds
-Erin: folds
-Frank: calls $1.50
-*** FLOP *** [8h 8d 3c]
-Frank: checks
-Carol: bets $4.00
-Frank: folds
-Uncalled bet ($4.00) returned to Carol
-Carol collected $5.50 from pot
-*** SUMMARY ***
-Total pot $5.50
-Board [8h 8d 3c]
+ORDER #9000000153 | placed 2024-01-05 06:28:12 UTC | currency EUR
+Source: demo-TableTypeB-5
+Customer: Frank
+Line 1: SKU-1943 | qty 10 | unit 19.99 | total 199.90
+Line 2: SKU-1654 | qty 10 | unit 12.50 | total 125.00
+Net total: 324.90
+Shipping: 9.90
+--- EVENTS ---
+2024-01-05 06:28:12 PLACED by Frank
+2024-01-05 08:20:11 CONFIRMED by Alice
+2024-01-05 16:53:20 PICKED by Dave
+2024-01-05 22:38:07 PACKED by Carol
+2024-01-06 00:02:22 SHIPPED by Erin
+2024-01-07 10:02:22 DELIVERED | Frank
+--- SUMMARY ---
+Order total: 334.80
+Status: delivered
 
-PokerStars Hand #9000000154: Hold'em No Limit ($0.50/$1.00) - 2024/01/12 12:36:02 ET
-Table 'Demo-TableTypeB-5' 6-max Seat #4 is the button
-Seat 1: Alice ($154.00 in chips)
-Seat 2: Bob ($155.00 in chips)
-Seat 3: Carol ($173.00 in chips)
-Seat 4: Dave ($79.00 in chips)
-Seat 5: Erin ($95.00 in chips)
-Seat 6: Frank ($195.00 in chips)
-Erin: posts small blind $0.50
-Frank: posts big blind $1.00
-*** HOLE CARDS ***
-Alice: folds
-Bob: folds
-Carol: folds
-Dave: folds
-Frank: calls $1.50
-*** FLOP *** [Qd Jc 6h]
-Frank: checks
-Erin: bets $4.00
-Frank: folds
-Uncalled bet ($4.00) returned to Erin
-Erin collected $5.50 from pot
-*** SUMMARY ***
-Total pot $5.50
-Board [Qd Jc 6h]
+ORDER #9000000154 | placed 2024-01-06 23:09:46 UTC | currency EUR
+Source: demo-TableTypeB-5
+Customer: Alice
+Line 1: SKU-1358 | qty 4 | unit 4.50 | total 18.00
+Line 2: SKU-1737 | qty 5 | unit 4.50 | total 22.50
+Net total: 40.50
+Shipping: 0.00
+--- EVENTS ---
+2024-01-06 23:09:46 PLACED by Alice
+2024-01-07 00:04:10 CONFIRMED by Carol
+2024-01-07 07:37:56 PICKED by Dave
+2024-01-07 14:52:06 PACKED by Frank
+2024-01-07 22:00:37 SHIPPED by Bob
+2024-01-10 18:00:37 RETURNED | Alice
+--- SUMMARY ---
+Order total: 40.50
+Status: returned
 
-PokerStars Hand #9000000155: Hold'em No Limit ($0.50/$1.00) - 2024/01/12 12:20:41 ET
-Table 'Demo-TableTypeB-5' 6-max Seat #4 is the button
-Seat 1: Alice ($66.00 in chips)
-Seat 2: Bob ($107.00 in chips)
-Seat 3: Carol ($187.00 in chips)
-Seat 4: Dave ($192.00 in chips)
-Seat 5: Erin ($159.00 in chips)
-Seat 6: Frank ($90.00 in chips)
-Erin: posts small blind $0.50
-Frank: posts big blind $1.00
-*** HOLE CARDS ***
-Alice: folds
-Bob: folds
-Carol: folds
-Dave: raises $1.50 to $2.50
-Erin: folds
-Frank: calls $1.50
-*** FLOP *** [7c 3d 2s]
-Frank: checks
-Dave: bets $4.00
-Frank: folds
-Uncalled bet ($4.00) returned to Dave
-Dave collected $5.50 from pot
-*** SUMMARY ***
-Total pot $5.50
-Board [7c 3d 2s]
+ORDER #9000000155 | placed 2024-01-12 19:52:48 UTC | currency EUR
+Source: demo-TableTypeB-5
+Customer: Dave
+Line 1: SKU-1818 | qty 8 | unit 4.50 | total 36.00
+Line 2: SKU-1020 | qty 1 | unit 19.99 | total 19.99
+Net total: 55.99
+Shipping: 5.90
+--- EVENTS ---
+2024-01-12 19:52:48 PLACED by Dave
+2024-01-13 00:24:54 CONFIRMED by Alice
+2024-01-13 01:45:15 PICKED by Frank
+2024-01-13 04:45:11 PACKED by Carol
+2024-01-13 11:14:21 SHIPPED by Erin
+2024-01-15 21:14:21 DELIVERED | Dave
+--- SUMMARY ---
+Order total: 61.89
+Status: delivered
 
-PokerStars Hand #9000000156: Hold'em No Limit ($0.50/$1.00) - 2024/01/09 08:45:28 ET
-Table 'Demo-TableTypeB-5' 6-max Seat #4 is the button
-Seat 1: Alice ($185.00 in chips)
-Seat 2: Bob ($111.00 in chips)
-Seat 3: Carol ($91.00 in chips)
-Seat 4: Dave ($94.00 in chips)
-Seat 5: Erin ($78.00 in chips)
-Seat 6: Frank ($175.00 in chips)
-Erin: posts small blind $0.50
-Frank: posts big blind $1.00
-*** HOLE CARDS ***
-Alice: folds
-Bob: folds
-Carol: raises $2.50 to $3.50
-Dave: folds
-Erin: folds
-Frank: calls $2.50
-*** FLOP *** [Ts 9s 4c]
-Frank: checks
-Carol: bets $4.00
-Frank: folds
-Uncalled bet ($4.00) returned to Carol
-Carol collected $7.50 from pot
-*** SUMMARY ***
-Total pot $7.50
-Board [Ts 9s 4c]
+ORDER #9000000156 | placed 2024-01-18 03:23:23 UTC | currency EUR
+Source: demo-TableTypeB-5
+Customer: Carol
+Line 1: SKU-1621 | qty 11 | unit 12.50 | total 137.50
+Line 2: SKU-1054 | qty 7 | unit 12.50 | total 87.50
+Line 3: SKU-1210 | qty 2 | unit 19.99 | total 39.98
+Line 4: SKU-1713 | qty 4 | unit 34.00 | total 136.00
+Net total: 400.98
+Shipping: 9.90
+--- EVENTS ---
+2024-01-18 03:23:23 PLACED by Carol
+2024-01-18 12:41:39 CONFIRMED by Erin
+2024-01-18 17:34:58 PICKED by Dave
+2024-01-18 21:43:04 PACKED by Frank
+2024-01-18 22:38:29 SHIPPED by Alice
+2024-01-20 22:38:29 RETURNED | Carol
+--- SUMMARY ---
+Order total: 410.88
+Status: returned
 
-PokerStars Hand #9000000157: Hold'em No Limit ($0.50/$1.00) - 2024/01/06 22:28:05 ET
-Table 'Demo-TableTypeB-5' 6-max Seat #4 is the button
-Seat 1: Alice ($76.00 in chips)
-Seat 2: Bob ($200.00 in chips)
-Seat 3: Carol ($198.00 in chips)
-Seat 4: Dave ($134.00 in chips)
-Seat 5: Erin ($136.00 in chips)
-Seat 6: Frank ($100.00 in chips)
-Erin: posts small blind $0.50
-Frank: posts big blind $1.00
-*** HOLE CARDS ***
-Alice: folds
-Bob: folds
-Carol: folds
-Dave: folds
-Frank: calls $2.00
-*** FLOP *** [Ts 9s 4c]
-Frank: checks
-Erin: bets $4.00
-Frank: folds
-Uncalled bet ($4.00) returned to Erin
-Erin collected $6.50 from pot
-*** SUMMARY ***
-Total pot $6.50
-Board [Ts 9s 4c]
+ORDER #9000000157 | placed 2024-01-05 01:59:04 UTC | currency EUR
+Source: demo-TableTypeB-5
+Customer: Carol
+Line 1: SKU-1026 | qty 4 | unit 4.50 | total 18.00
+Line 2: SKU-1653 | qty 4 | unit 12.50 | total 50.00
+Line 3: SKU-1484 | qty 5 | unit 4.50 | total 22.50
+Line 4: SKU-1803 | qty 2 | unit 19.99 | total 39.98
+Net total: 130.48
+Shipping: 5.90
+--- EVENTS ---
+2024-01-05 01:59:04 PLACED by Carol
+2024-01-05 10:06:35 CONFIRMED by Alice
+2024-01-05 14:42:40 PICKED by Dave
+2024-01-06 00:05:04 PACKED by Erin
+2024-01-06 03:19:27 SHIPPED by Bob
+2024-01-08 23:19:27 RETURNED | Carol
+--- SUMMARY ---
+Order total: 136.38
+Status: returned
 
-PokerStars Hand #9000000158: Hold'em No Limit ($0.50/$1.00) - 2024/01/23 22:59:44 ET
-Table 'Demo-TableTypeB-5' 6-max Seat #4 is the button
-Seat 1: Alice ($190.00 in chips)
-Seat 2: Bob ($117.00 in chips)
-Seat 3: Carol ($91.00 in chips)
-Seat 4: Dave ($111.00 in chips)
-Seat 5: Erin ($95.00 in chips)
-Seat 6: Frank ($120.00 in chips)
-Erin: posts small blind $0.50
-Frank: posts big blind $1.00
-*** HOLE CARDS ***
-Alice: folds
-Bob: folds
-Carol: folds
-Dave: folds
-Frank: calls $1.50
-*** FLOP *** [Ts 9s 4c]
-Frank: checks
-Erin: bets $4.00
-Frank: folds
-Uncalled bet ($4.00) returned to Erin
-Erin collected $5.50 from pot
-*** SUMMARY ***
-Total pot $5.50
-Board [Ts 9s 4c]
+ORDER #9000000158 | placed 2024-01-12 06:47:35 UTC | currency EUR
+Source: demo-TableTypeB-5
+Customer: Dave
+Line 1: SKU-1577 | qty 4 | unit 19.99 | total 79.96
+Line 2: SKU-1770 | qty 1 | unit 12.50 | total 12.50
+Line 3: SKU-1087 | qty 12 | unit 4.50 | total 54.00
+Net total: 146.46
+Shipping: 9.90
+--- EVENTS ---
+2024-01-12 06:47:35 PLACED by Dave
+2024-01-12 12:45:26 CONFIRMED by Alice
+2024-01-12 22:04:52 PICKED by Carol
+2024-01-13 02:02:27 PACKED by Bob
+2024-01-13 03:10:20 SHIPPED by Frank
+2024-01-14 15:10:20 RETURNED | Dave
+--- SUMMARY ---
+Order total: 156.36
+Status: returned
 
-PokerStars Hand #9000000159: Hold'em No Limit ($0.50/$1.00) - 2024/01/26 15:01:23 ET
-Table 'Demo-TableTypeB-5' 6-max Seat #4 is the button
-Seat 1: Alice ($179.00 in chips)
-Seat 2: Bob ($93.00 in chips)
-Seat 3: Carol ($82.00 in chips)
-Seat 4: Dave ($76.00 in chips)
-Seat 5: Erin ($139.00 in chips)
-Seat 6: Frank ($161.00 in chips)
-Erin: posts small blind $0.50
-Frank: posts big blind $1.00
-*** HOLE CARDS ***
-Alice: folds
-Bob: folds
-Carol: folds
-Dave: folds
-Frank: calls $2.50
-*** FLOP *** [Ts 9s 4c]
-Frank: checks
-Erin: bets $4.00
-Frank: folds
-Uncalled bet ($4.00) returned to Erin
-Erin collected $7.50 from pot
-*** SUMMARY ***
-Total pot $7.50
-Board [Ts 9s 4c]
+ORDER #9000000159 | placed 2024-01-18 17:17:16 UTC | currency EUR
+Source: demo-TableTypeB-5
+Customer: Erin
+Line 1: SKU-1514 | qty 12 | unit 4.50 | total 54.00
+Line 2: SKU-1819 | qty 10 | unit 79.00 | total 790.00
+Line 3: SKU-1150 | qty 10 | unit 79.00 | total 790.00
+Line 4: SKU-1177 | qty 2 | unit 34.00 | total 68.00
+Net total: 1702.00
+Shipping: 0.00
+--- EVENTS ---
+2024-01-18 17:17:16 PLACED by Erin
+2024-01-18 20:59:07 CONFIRMED by Bob
+2024-01-19 00:21:15 PICKED by Dave
+2024-01-19 01:09:42 PACKED by Frank
+2024-01-19 02:35:25 SHIPPED by Alice
+2024-01-20 17:35:25 DELIVERED | Erin
+--- SUMMARY ---
+Order total: 1702.00
+Status: delivered
 
-PokerStars Hand #9000000160: Hold'em No Limit ($0.50/$1.00) - 2024/01/23 23:30:33 ET
-Table 'Demo-TableTypeB-5' 6-max Seat #4 is the button
-Seat 1: Alice ($78.00 in chips)
-Seat 2: Bob ($92.00 in chips)
-Seat 3: Carol ($141.00 in chips)
-Seat 4: Dave ($78.00 in chips)
-Seat 5: Erin ($175.00 in chips)
-Seat 6: Frank ($179.00 in chips)
-Erin: posts small blind $0.50
-Frank: posts big blind $1.00
-*** HOLE CARDS ***
-Alice: folds
-Bob: folds
-Carol: folds
-Dave: raises $2.00 to $3.00
-Erin: folds
-Frank: calls $2.00
-*** FLOP *** [8h 8d 3c]
-Frank: checks
-Dave: bets $4.00
-Frank: folds
-Uncalled bet ($4.00) returned to Dave
-Dave collected $6.50 from pot
-*** SUMMARY ***
-Total pot $6.50
-Board [8h 8d 3c]
+ORDER #9000000160 | placed 2024-01-27 22:50:11 UTC | currency EUR
+Source: demo-TableTypeB-5
+Customer: Bob
+Line 1: SKU-1406 | qty 7 | unit 79.00 | total 553.00
+Net total: 553.00
+Shipping: 9.90
+--- EVENTS ---
+2024-01-27 22:50:11 PLACED by Bob
+2024-01-28 04:29:05 CONFIRMED by Erin
+2024-01-28 09:16:38 PICKED by Carol
+2024-01-28 17:11:36 PACKED by Frank
+2024-01-28 17:29:26 SHIPPED by Alice
+2024-01-31 01:29:26 RETURNED | Bob
+--- SUMMARY ---
+Order total: 562.90
+Status: returned
 
-PokerStars Hand #9000000161: Hold'em No Limit ($0.50/$1.00) - 2024/01/22 16:22:08 ET
-Table 'Demo-TableTypeB-5' 6-max Seat #4 is the button
-Seat 1: Alice ($106.00 in chips)
-Seat 2: Bob ($93.00 in chips)
-Seat 3: Carol ($170.00 in chips)
-Seat 4: Dave ($188.00 in chips)
-Seat 5: Erin ($74.00 in chips)
-Seat 6: Frank ($91.00 in chips)
-Erin: posts small blind $0.50
-Frank: posts big blind $1.00
-*** HOLE CARDS ***
-Alice: folds
-Bob: folds
-Carol: folds
-Dave: folds
-Frank: calls $2.50
-*** FLOP *** [8h 8d 3c]
-Frank: checks
-Erin: bets $4.00
-Frank: folds
-Uncalled bet ($4.00) returned to Erin
-Erin collected $7.50 from pot
-*** SUMMARY ***
-Total pot $7.50
-Board [8h 8d 3c]
+ORDER #9000000161 | placed 2024-01-04 15:05:21 UTC | currency EUR
+Source: demo-TableTypeB-5
+Customer: Bob
+Line 1: SKU-1898 | qty 9 | unit 19.99 | total 179.91
+Line 2: SKU-1392 | qty 7 | unit 19.99 | total 139.93
+Line 3: SKU-1585 | qty 11 | unit 34.00 | total 374.00
+Net total: 693.84
+Shipping: 9.90
+--- EVENTS ---
+2024-01-04 15:05:21 PLACED by Bob
+2024-01-04 23:14:23 CONFIRMED by Frank
+2024-01-05 02:15:40 PICKED by Alice
+2024-01-05 09:12:49 PACKED by Dave
+2024-01-05 16:08:51 SHIPPED by Carol
+2024-01-07 05:08:51 DELIVERED | Bob
+--- SUMMARY ---
+Order total: 703.74
+Status: delivered
 
-PokerStars Hand #9000000162: Hold'em No Limit ($0.50/$1.00) - 2024/01/17 04:19:10 ET
-Table 'Demo-TableTypeB-5' 6-max Seat #4 is the button
-Seat 1: Alice ($148.00 in chips)
-Seat 2: Bob ($192.00 in chips)
-Seat 3: Carol ($132.00 in chips)
-Seat 4: Dave ($80.00 in chips)
-Seat 5: Erin ($124.00 in chips)
-Seat 6: Frank ($110.00 in chips)
-Erin: posts small blind $0.50
-Frank: posts big blind $1.00
-*** HOLE CARDS ***
-Alice: folds
-Bob: folds
-Carol: raises $2.00 to $3.00
-Dave: folds
-Erin: folds
-Frank: calls $2.00
-*** FLOP *** [Ah Kd 5h]
-Frank: checks
-Carol: bets $4.00
-Frank: folds
-Uncalled bet ($4.00) returned to Carol
-Carol collected $6.50 from pot
-*** SUMMARY ***
-Total pot $6.50
-Board [Ah Kd 5h]
+ORDER #9000000162 | placed 2024-01-23 08:38:59 UTC | currency EUR
+Source: demo-TableTypeB-5
+Customer: Alice
+Line 1: SKU-1287 | qty 5 | unit 19.99 | total 99.95
+Line 2: SKU-1995 | qty 8 | unit 4.50 | total 36.00
+Line 3: SKU-1307 | qty 4 | unit 12.50 | total 50.00
+Net total: 185.95
+Shipping: 9.90
+--- EVENTS ---
+2024-01-23 08:38:59 PLACED by Alice
+2024-01-23 16:17:48 CONFIRMED by Dave
+2024-01-23 21:51:05 PICKED by Carol
+2024-01-24 05:02:43 PACKED by Bob
+2024-01-24 06:38:55 SHIPPED by Frank
+2024-01-25 22:38:55 DELIVERED | Alice
+--- SUMMARY ---
+Order total: 195.85
+Status: delivered
 
-PokerStars Hand #9000000163: Hold'em No Limit ($0.50/$1.00) - 2024/01/21 17:17:08 ET
-Table 'Demo-TableTypeB-5' 6-max Seat #4 is the button
-Seat 1: Alice ($196.00 in chips)
-Seat 2: Bob ($83.00 in chips)
-Seat 3: Carol ($188.00 in chips)
-Seat 4: Dave ($103.00 in chips)
-Seat 5: Erin ($99.00 in chips)
-Seat 6: Frank ($103.00 in chips)
-Erin: posts small blind $0.50
-Frank: posts big blind $1.00
-*** HOLE CARDS ***
-Alice: folds
-Bob: folds
-Carol: folds
-Dave: folds
-Frank: calls $2.00
-*** FLOP *** [8h 8d 3c]
-Frank: checks
-Erin: bets $4.00
-Frank: folds
-Uncalled bet ($4.00) returned to Erin
-Erin collected $6.50 from pot
-*** SUMMARY ***
-Total pot $6.50
-Board [8h 8d 3c]
+ORDER #9000000163 | placed 2024-01-27 14:49:28 UTC | currency EUR
+Source: demo-TableTypeB-5
+Customer: Frank
+Line 1: SKU-1413 | qty 5 | unit 79.00 | total 395.00
+Net total: 395.00
+Shipping: 0.00
+--- EVENTS ---
+2024-01-27 14:49:28 PLACED by Frank
+2024-01-27 23:51:24 CONFIRMED by Dave
+2024-01-28 09:38:25 PICKED by Carol
+2024-01-28 12:40:37 PACKED by Alice
+2024-01-28 16:11:30 SHIPPED by Erin
+2024-01-29 07:11:30 DELIVERED | Frank
+--- SUMMARY ---
+Order total: 395.00
+Status: delivered
 
-PokerStars Hand #9000000164: Hold'em No Limit ($0.50/$1.00) - 2024/01/22 19:46:57 ET
-Table 'Demo-TableTypeB-5' 6-max Seat #4 is the button
-Seat 1: Alice ($70.00 in chips)
-Seat 2: Bob ($67.00 in chips)
-Seat 3: Carol ($80.00 in chips)
-Seat 4: Dave ($71.00 in chips)
-Seat 5: Erin ($127.00 in chips)
-Seat 6: Frank ($113.00 in chips)
-Erin: posts small blind $0.50
-Frank: posts big blind $1.00
-*** HOLE CARDS ***
-Alice: folds
-Bob: folds
-Carol: folds
-Dave: folds
-Frank: calls $2.00
-*** FLOP *** [8h 8d 3c]
-Frank: checks
-Erin: bets $4.00
-Frank: folds
-Uncalled bet ($4.00) returned to Erin
-Erin collected $6.50 from pot
-*** SUMMARY ***
-Total pot $6.50
-Board [8h 8d 3c]
+ORDER #9000000164 | placed 2024-01-02 16:37:07 UTC | currency EUR
+Source: demo-TableTypeB-5
+Customer: Alice
+Line 1: SKU-1650 | qty 9 | unit 34.00 | total 306.00
+Line 2: SKU-1247 | qty 2 | unit 4.50 | total 9.00
+Line 3: SKU-1608 | qty 6 | unit 34.00 | total 204.00
+Line 4: SKU-1983 | qty 8 | unit 12.50 | total 100.00
+Net total: 619.00
+Shipping: 5.90
+--- EVENTS ---
+2024-01-02 16:37:07 PLACED by Alice
+2024-01-03 02:06:29 CONFIRMED by Carol
+2024-01-03 08:03:39 PICKED by Bob
+2024-01-03 12:33:26 PACKED by Dave
+2024-01-03 14:10:44 SHIPPED by Erin
+2024-01-04 03:10:44 RETURNED | Alice
+--- SUMMARY ---
+Order total: 624.90
+Status: returned
 

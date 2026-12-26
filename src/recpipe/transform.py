@@ -11,8 +11,8 @@ Rules live in a small JSON file so a transformation is reviewable and repeatable
 
     {
         "rules": [
-            {"pattern": "\\\\bAliceP\\\\b", "replacement": "Player1"},
-            {"pattern": "\\\\bBobQ\\\\b",   "replacement": "Player2"}
+            {"pattern": "\\\\bAlice\\\\b", "replacement": "Person1"},
+            {"pattern": "\\\\bBob\\\\b",   "replacement": "Person2"}
         ]
     }
 

@@ -12,7 +12,7 @@ analytics software. I built an **automated Python pipeline** that:
 
 1. **audited** the raw data and surfaced hidden quality issues (duplicate datasets),
 2. **reduced** it ~17× down to a distribution-preserving representative sample,
-3. **transformed** it through several stages so an external analytics tool (Hand2Note)
+3. **transformed** it through several stages so a third-party analytics tool
    could read it without distortion, and
 4. **validated and audited every step** — finishing with **zero validation mismatches**,
    and never once overwriting the original data.
@@ -21,8 +21,9 @@ Along the way I diagnosed and **worked around a silent third-party deduplication
 issue** that had been distorting the client's import results. The deliverable: a clean, trusted,
 **import-ready ~1.13M-record dataset**, plus reusable scripts and documentation.
 
-> *This is not a poker project. It is a data-automation project — the poker data was just
-> the domain.*
+> *The records came from a simulation tool the client uses. Its field and the third-party
+> product are deliberately not named: the subject here is the data engineering, and the
+> same approach applies to any large archive of text records.*
 
 ---
 
@@ -70,7 +71,7 @@ These are the parts that show real engineering, not just "ran a script":
 - **Caught a hidden data-quality bug.** I detected duplicate `_old`/`_fixed` folders with
   identical record counts (a double-counting risk) and excluded them — which is *why* the
   clean dataset is 59.7k files / 9.7M records instead of the raw 64.9k / 11.6M.
-- **Defeated content-based deduplication.** When perspective-duplication lost records, I
+- **Worked around content-based deduplication.** When perspective-duplication lost records, I
   realized every record shared an identical timestamp, and injected unique, incrementing
   timestamps. I then proved the remaining ~3% "loss" was **genuine duplicate content**
   (zero information loss), not a defect.
@@ -95,7 +96,7 @@ These are the parts that show real engineering, not just "ran a script":
 - **Replaced manual, error-prone handling** with a repeatable, parameterized pipeline.
 - **~17× smaller dataset** with the statistical distribution preserved → faster, lighter,
   more reliable imports.
-- **Audited, validated output the client can trust** (0 mismatches, independent verification).
+- **Audited, validated output the client can trust** (0 mismatches, separate verification pass).
 - **Surfaced and fixed hidden data-quality issues** (duplicate datasets) the client hadn't noticed.
 - **Diagnosed and worked around a silent third-party deduplication issue** that had been distorting the client's import results.
 - **Reusable scripts + documentation** delivered, so future runs need no rework.
@@ -107,7 +108,7 @@ These are the parts that show real engineering, not just "ran a script":
 ```
    RAW INPUT                AUDIT + REDUCE          IDENTITY            PERSPECTIVE         IMPORT-READY
  ~64.9k files     ─────►   proportional    ─────►  isolation   ─────►  duplication  ─────►  ~1.13M records
- ~11.6M records           sampling                (relabel noise)     (2 viewpoints,        (Hand2Note,
+ ~11.6M records           sampling                (relabel noise)     (2 viewpoints,        (analytics tool,
  37 folders                  │                                         unique id+time)       0 mismatches)
        │                     │                          ▲
        └─ data-quality ──►  ~9.7M records ──►  ~567k representative records
@@ -120,7 +121,7 @@ These are the parts that show real engineering, not just "ran a script":
 ## Tools
 
 Python (regex, `pathlib`, `openpyxl`), CSV/Excel reporting, binary-safe file I/O
-(CRLF & encoding preserved), Windows/PowerShell, Hand2Note (client analytics tool).
+(CRLF & encoding preserved), Windows/PowerShell.
 Full documentation + file-based project memory for continuity.
 
 ---
@@ -137,8 +138,9 @@ The reusable core of this work now lives in this repository as **recpipe** (see 
   regex substitution rules applied per record, with record counts verified unchanged.
 - Stage **4** (perspective duplication) is not yet generalized; it is on the
   [roadmap](ROADMAP.md). An illustration of what stages 3–4 did to one record is in
-  [case_study_stage34_example.txt](case_study_stage34_example.txt).
-- The read-back verification and independent-validation patterns described above are
+  [case_study_stage34_example.txt](case_study_stage34_example.txt), shown in a neutral
+  business format.
+- The read-back verification and separate-validation patterns described above are
   built into every recpipe command.
 
 All numbers in this document describe the original private engagement; the repository

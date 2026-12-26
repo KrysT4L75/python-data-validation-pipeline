@@ -1,45 +1,33 @@
-# NOTE: not a real file — shown here for illustration only.
+# NOTE: not a real file — a synthetic illustration in a neutral business format, not the
+# client's record format.
 # This is what ONE input record becomes after Stage 3 (identity isolation) and
-# Stage 4 (perspective duplication): the same hand is emitted twice, once with each
-# "main" actor relabelled to the hero ("Gedeon"), with unique IDs + timestamps so the
-# analytics tool cannot collapse them. Folding actors are relabelled "<pos>_folded-preflop".
+# Stage 4 (perspective duplication): the same transfer is emitted twice, once from the
+# point of view of each main party, which is relabelled "FOCUS". The copies get unique
+# IDs + timestamps so the analytics tool cannot collapse them. Parties that play no part
+# in the analysis are relabelled "<role>_inactive".
 
-=== COPY A — main actor "BU" becomes the hero (id ...0011, time :00) ===
-PokerStars Hand #90000000011: Hold'em No Limit ($0.50/$1.00) - 2024/01/01 12:00:00 ET
-Table 'DemoTable' 6-max Seat #4 is the button
-Seat 1: LJ_folded-preflop ($100.00 in chips)
-Seat 2: HJ_folded-preflop ($100.00 in chips)
-Seat 3: CO_folded-preflop ($100.00 in chips)
-Seat 4: Gedeon ($100.00 in chips)
-Seat 5: SB_folded-preflop ($100.00 in chips)
-Seat 6: BB ($100.00 in chips)
-SB_folded-preflop: posts small blind $0.50
-BB: posts big blind $1.00
-*** HOLE CARDS ***
-LJ_folded-preflop: folds
-HJ_folded-preflop: folds
-CO_folded-preflop: folds
-Gedeon: raises $2.00 to $3.00
-SB_folded-preflop: folds
-BB: calls $2.00
-... (flop/showdown/summary unchanged, BU -> Gedeon throughout) ...
+=== COPY A — main party "SENDER" becomes the focus (id ...0011, time :00) ===
+TRANSFER #90000000011 | 2024-01-01 12:00:00 UTC | currency EUR
+Party 1: FOCUS (balance 100.00)
+Party 2: RECEIVER (balance 100.00)
+Party 3: BROKER_inactive (balance 100.00)
+Party 4: AUDITOR_inactive (balance 100.00)
+--- EVENTS ---
+BROKER_inactive: no action
+AUDITOR_inactive: no action
+FOCUS: requests transfer of 30.00
+RECEIVER: accepts transfer of 30.00
+... (summary unchanged, SENDER -> FOCUS throughout) ...
 
-=== COPY B — main actor "BB" becomes the hero (id ...0012, time :01) ===
-PokerStars Hand #90000000012: Hold'em No Limit ($0.50/$1.00) - 2024/01/01 12:00:01 ET
-Table 'DemoTable' 6-max Seat #4 is the button
-Seat 1: LJ_folded-preflop ($100.00 in chips)
-Seat 2: HJ_folded-preflop ($100.00 in chips)
-Seat 3: CO_folded-preflop ($100.00 in chips)
-Seat 4: BU ($100.00 in chips)
-Seat 5: SB_folded-preflop ($100.00 in chips)
-Seat 6: Gedeon ($100.00 in chips)
-SB_folded-preflop: posts small blind $0.50
-Gedeon: posts big blind $1.00
-*** HOLE CARDS ***
-LJ_folded-preflop: folds
-HJ_folded-preflop: folds
-CO_folded-preflop: folds
-BU: raises $2.00 to $3.00
-SB_folded-preflop: folds
-Gedeon: calls $2.00
-... (flop/showdown/summary unchanged, BB -> Gedeon throughout) ...
+=== COPY B — main party "RECEIVER" becomes the focus (id ...0012, time :01) ===
+TRANSFER #90000000012 | 2024-01-01 12:00:01 UTC | currency EUR
+Party 1: SENDER (balance 100.00)
+Party 2: FOCUS (balance 100.00)
+Party 3: BROKER_inactive (balance 100.00)
+Party 4: AUDITOR_inactive (balance 100.00)
+--- EVENTS ---
+BROKER_inactive: no action
+AUDITOR_inactive: no action
+SENDER: requests transfer of 30.00
+FOCUS: accepts transfer of 30.00
+... (summary unchanged, RECEIVER -> FOCUS throughout) ...

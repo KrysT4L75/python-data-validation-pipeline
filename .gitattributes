@@ -1,0 +1,3 @@
+# The sample data has CRLF line endings on purpose (recpipe passes bytes through
+# untouched), so git must never normalize it: byte counts stay the same on every OS.
+examples/sample_data/** -text

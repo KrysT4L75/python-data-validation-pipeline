@@ -6,6 +6,19 @@ follow [Semantic Versioning](https://semver.org/) once it reaches 1.0.
 
 ## [Unreleased]
 
+### Changed
+
+- Sample dataset, demo rules and documentation examples now use a synthetic order export
+  (same shape as before: 13 files, 240 records, a planted duplicate folder and an empty
+  file). The quickstart marker is now `"ORDER #"`. No change to the package's behavior.
+- README leads with the measured results of the original project, and describes more
+  precisely what `validate` shares with the other stages.
+
+### Fixed
+
+- The sample data keeps its CRLF line endings in git (`.gitattributes`), so the byte
+  counts in the README are the same on every operating system.
+
 ## [0.1.0] — 2026-07-08
 
 First packaged release. The project graduated from two standalone scripts (a

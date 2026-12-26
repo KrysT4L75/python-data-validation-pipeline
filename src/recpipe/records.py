@@ -2,7 +2,7 @@
 
 A "record-based text file" is a plain-text file containing many records back to back,
 where each record begins at a line starting with a known marker string (for example
-``"PokerStars Hand #"`` in poker hand histories, or ``"BEGIN:VCARD"`` in vCard exports).
+``"ORDER #"`` in an order export, or ``"BEGIN:VCARD"`` in vCard exports).
 
 Everything here operates on raw bytes on purpose: the pipeline must never re-encode,
 re-wrap or normalize the data it passes through. CRLF line endings, encodings and any

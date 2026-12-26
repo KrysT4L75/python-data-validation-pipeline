@@ -52,7 +52,7 @@ requires touching the core sampling logic:
 
 To keep the tool small and predictable:
 
-- No format-specific parsers (poker, logs, vCard…) in the core — recpipe only knows
+- No format-specific parsers (orders, logs, vCard…) in the core — recpipe only knows
   "records start at a marker line".
 - No in-place modification mode. Ever.
 - No heavy dependency stack; the core stays stdlib-only.
