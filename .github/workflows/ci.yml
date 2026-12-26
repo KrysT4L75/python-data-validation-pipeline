@@ -45,20 +45,20 @@ jobs:
       - run: python -m pip install -e .
       - name: audit
         run: |
-          recpipe audit --input examples/sample_data --marker "PokerStars Hand #"
+          recpipe audit --input examples/sample_data --marker "ORDER #"
       - name: reduce
         run: |
           recpipe reduce --input examples/sample_data --output /tmp/reduced \
-            --divisor 5 --marker "PokerStars Hand #" --apply --report /tmp/reduce_report.csv
+            --divisor 5 --marker "ORDER #" --apply --report /tmp/reduce_report.csv
       - name: transform
         run: |
           recpipe transform --input /tmp/reduced --output /tmp/anonymized \
-            --rules examples/rules/anonymize.json --marker "PokerStars Hand #" --apply
+            --rules examples/rules/anonymize.json --marker "ORDER #" --apply
       - name: validate reduce
         run: |
           recpipe validate --input examples/sample_data --output /tmp/reduced \
-            --divisor 5 --marker "PokerStars Hand #"
+            --divisor 5 --marker "ORDER #"
       - name: validate transform
         run: |
           recpipe validate --input /tmp/reduced --output /tmp/anonymized \
-            --marker "PokerStars Hand #"
+            --marker "ORDER #"

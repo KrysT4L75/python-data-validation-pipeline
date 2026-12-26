@@ -45,5 +45,5 @@ def test_empty_marker_rejected():
 
 
 def test_marker_with_regex_specials_is_escaped():
-    pattern = compile_marker("Hand #(1)*")
-    assert count_records(b"Hand #(1)*\r\nbody\r\n", pattern) == 1
+    pattern = compile_marker("Order #(1)*")
+    assert count_records(b"Order #(1)*\r\nbody\r\n", pattern) == 1

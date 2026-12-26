@@ -23,7 +23,7 @@ from .validate import validate_tree, write_validate_report
 
 def _add_common(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--marker", required=True,
-                        help="String a record-start line begins with (e.g. 'PokerStars Hand #').")
+                        help="String a record-start line begins with (e.g. 'ORDER #').")
     parser.add_argument("--glob", default=DEFAULT_GLOB,
                         help=f"Filename pattern to match (default: {DEFAULT_GLOB}).")
     parser.add_argument("--report", type=Path, default=None,

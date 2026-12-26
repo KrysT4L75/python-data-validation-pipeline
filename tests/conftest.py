@@ -8,7 +8,7 @@ MARKER = "### RECORD "
 
 
 def make_record(i: int, body: str = "some payload line") -> bytes:
-    return f"{MARKER}{i}\r\nplayer: Alice\r\n{body}\r\n\r\n".encode()
+    return f"{MARKER}{i}\r\ncustomer: Alice\r\n{body}\r\n\r\n".encode()
 
 
 def write_dataset(root: Path, spec: dict[str, dict[str, int]]) -> int:
